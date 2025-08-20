@@ -1,0 +1,2 @@
+C:\Users\UPN\Downloads\S1_GITHUB\S1_GITHUB\obj\Debug\S1_GITHUB.csproj.AssemblyReference.cache
+C:\Users\UPN\Downloads\S1_GITHUB\S1_GITHUB\obj\Debug\S1_GITHUB.csproj.CoreCompileInputs.cache
